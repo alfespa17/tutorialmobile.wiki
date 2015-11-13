@@ -23,6 +23,8 @@ El archivo básico de configuración de cada aplicación Android se encuentra en
 
 Las aplicaciones Android se desarrollan en capas, cada uno de las pantallas de los formularios se definen en la carpeta de layouts mediante archivos XML, estas se pueden crear considerando las diferentes resoluciones de los dispositivos.
 
+![](https://drive.google.com/open?id=0Bxu5uugfZfmyMGNReFNMZ19vYkk)
+
 ### Definición de Constantes.
 
 Debido a que Android es una plataforma multi-lenguaje todas las cadenas de texto de nuestras aplicaciones deben de crearse en la carpeta de values/strings como se puede visualizar a continuación.
