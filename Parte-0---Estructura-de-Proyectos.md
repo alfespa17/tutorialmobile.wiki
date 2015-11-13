@@ -9,7 +9,15 @@ El archivo básico de configuración de cada aplicación Android se encuentra en
     <?xml version="1.0" encoding="utf-8"?>
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
         package="myactivites.activities" >
+
+
     <uses-sdk android:minSdkVersion="16" android:targetSdkVersion="23"/>
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
 
 ### Definición de Layouts.
 
