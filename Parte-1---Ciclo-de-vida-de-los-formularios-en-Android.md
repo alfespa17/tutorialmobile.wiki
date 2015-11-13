@@ -4,5 +4,7 @@ Todos los formularios en android se denominan actividades, cada actividad tiene 
 
 ![](http://developer.android.com/images/activity_lifecycle.png)
 
+Para comprender mejor como funciona el ciclo de vida podemos ejecutar el codigo de ejemplo "Ejemplo1CicloVida"
+
 
 
