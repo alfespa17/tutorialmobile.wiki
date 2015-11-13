@@ -1,4 +1,4 @@
-# Introducción
+## Introducción
 
 A continuación se describe de forma básica la estructura de los proyectos en Android.
 
